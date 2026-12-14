@@ -5,7 +5,7 @@ go 1.25.0
 require (
 	github.com/golang-sql/civil v0.0.0-20220223132316-b832511892a9
 	github.com/jackc/pgx/v5 v5.13.0
-	github.com/shopspring/decimal v1.4.0
+	github.com/shopspring/decimal v1.6.0
 	gorm.io/gorm v1.31.2
 )
 
